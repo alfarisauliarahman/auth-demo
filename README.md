@@ -1,3 +1,5 @@
+**Bahasa Indonesia** · [English](README.en.md)
+
 # Auth Demo - Laravel 12 Authentication & RBAC
 
 Proyek tugas mata kuliah Pemrograman Web yang mengimplementasikan sistem autentikasi berbasis Laravel 12 dengan Laravel Breeze, dilengkapi fitur Role-Based Access Control (RBAC).
